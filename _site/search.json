@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "Studienplaene_SP22.html",
+    "href": "Studienplaene_SP22.html",
+    "title": "Studienpläne SP22",
+    "section": "",
+    "text": "Die Dateien stammen von den öffentlich zugänglichen Studiengangsseiten der PHBern (Abruf: 18. September 2026).\n\n\n\nStudiengang\nStudienplan\n\n\n\n\nIntegriertes Bachelor- und Masterstudium; regulärer Master; Master S1+\nPDF (Quelle)\n\n\nKonsekutiver Master\nPDF (Quelle)\n\n\nMaster Stufenerweiterung\nPDF (Quelle)\n\n\nFachdiplom\nPDF (Quelle)\n\n\nErweiterungsdiplom\nPDF (Quelle)\n\n\n\nFür die auf Porta ebenfalls aufgeführten Zusatzleistungen IHP ist auf der öffentlichen Studiengangsseite kein eigener SP22-Studienplan verlinkt."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "QT-Forschung",
+    "section": "",
+    "text": "Dieses Produkt ist in einem Kontext des Lernens an der PHBern entstanden."
+  },
+  {
+    "objectID": "index.html#workflow-durchs-modul-forschung-und-digitalität",
+    "href": "index.html#workflow-durchs-modul-forschung-und-digitalität",
+    "title": "QT-Forschung",
+    "section": "Workflow durchs Modul Forschung und Digitalität",
+    "text": "Workflow durchs Modul Forschung und Digitalität\n\n\nModulablaufdiagramm separat öffnen"
+  },
+  {
+    "objectID": "Modulablaufdiagramm.html",
+    "href": "Modulablaufdiagramm.html",
+    "title": "Modulablaufdiagramm",
+    "section": "",
+    "text": "stateDiagram-v2\nstate ParallelStart &lt;&lt;fork&gt;&gt;\nstate ParallelEnd &lt;&lt;join&gt;&gt;\nstate Betreuungsweg &lt;&lt;choice&gt;&gt;\n\n[*] --&gt; ParallelStart\nParallelStart --&gt; Betreuungsweg: Betreuung für den LNW organisieren\nParallelStart --&gt; Lerngelegenheiten\n\nBetreuungsweg --&gt; Bios: mit Kosta\nBios : Bios-Webseite, für die Kosta anmelden\nBios --&gt; Kosta: Kompetenzstandanalyse durchführen\nKosta : Kompetenzstandanalyse (Kosta)\nKosta --&gt; BetreuungKosta: Betreuung für den LNW wird zugewiesen\nBetreuungKosta --&gt; MailKosta: Mail an Betreuung, QTV in Cc\nMailKosta --&gt; PDF: letzte PDF-Seite anhängen\nPDF : Kosta-PDF, letzte Seite\n\nBetreuungsweg --&gt; QTV: exklusiv ohne Kosta, Betreuung per Mail anfragen\nQTV --&gt; KeineKosta: keine Kosta durchführen\nKeineKosta --&gt; BetreuungOhneKosta: Betreuung für den LNW wird zugewiesen\nBetreuungOhneKosta --&gt; MailOhneKosta: Mail an Betreuung, QTV in Cc\nMailOhneKosta --&gt; Hinweis: erwähnen, dass keine Kosta gemacht wurde\n\nPDF --&gt; Direktbetreuung\nHinweis --&gt; Direktbetreuung\nDirektbetreuung --&gt; Vereinbarung: Betreuung und Studi arbeiten allein weiter\nVereinbarung --&gt; ILIAS: Vereinbarung ausfüllen\nILIAS : ILIAS, Vereinbarung annehmen\nILIAS --&gt; AnmeldungLNW: Studi meldet sich für den LNW an\nAnmeldungLNW --&gt; Beurteilung: bis Ende der K-Woche, Prüfungswoche\nBeurteilung --&gt; Ergebnis: bestanden oder nicht bestanden\nErgebnis --&gt; ParallelEnd\n\nLerngelegenheiten: vor oder nach der Kosta, üblicherweise danach\nLerngelegenheiten --&gt; ParallelEnd\nParallelEnd --&gt; [*]\n\n\n\n\n\n\nBios: öffentliches Anlassverzeichnis · QT-ILIAS-Kursseite"
+  }
+]

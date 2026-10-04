@@ -1,0 +1,268 @@
+---
+title: "Empfehlungen von Lernwegen nach Studiengängen"
+subtitle: "Vorlage für Querschnittsthemenverantwortliche"
+author: ""
+description: "Lerngelegenheiten und Empfehlungen für das Querschnittsthema Forschungs- und Berufsfeldorientierung an der Sekundarstufe I."
+format: phbern-typst
+number-sections: true
+toc: true
+toc-depth: 1
+institut: Sekundarstufe I
+---
+
+Stand: 2. Oktober 2026. Die Studiengangsempfehlungen stammen aus [Porta](https://porta.phbern.ch/content/page/6617f355f26ed250c56595a1); die Bachelor-Lerngelegenheiten wurden anhand der ergänzten Liste vom 2. Oktober 2026 aktualisiert. Die Gliederung folgt der Vorlage «Empfehlungen von Lernwegen nach Studiengängen». Ein Gedankenstrich in der Spalte «Indikatoren» bedeutet, dass in den vorliegenden Angaben keine Zuordnung ausgewiesen ist.
+
+{{< pagebreak >}}
+
+# Empfehlungen für Lernwegen im Modul des Querschnittsthemas {#qt-modul}
+
+## Grundsätzliche Beschreibung des Lernangebots im Modul in 1-3 Sätzen
+
+Das Modul «Forschungs- und Berufsfeldorientierung» im Master umfasst 5 ECTS. Im Zentrum steht empirische Forschung im Bildungsbereich. Es verbindet den Umgang mit wissenschaftlicher Literatur und Forschungsergebnissen mit der kritischen Reflexion des eigenen Berufs- und Unterrichtshandelns.
+
+## Angebot der Lerngelegenheiten in Tabellenform
+
+| Semester | Titel der Lerngelegenheit | Indikatoren |
+|---|---|---|
+| HS oder FS | Wissenschaftliches Arbeiten und Forschung in der pädagogischen Praxis | 1, 2, 3, 4, 5, 6 |
+| HS oder FS | Bildung im Zeitalter der KI | 5, 6 |
+| HS oder FS | Die Macht der Überzeugungen. Eine kritische Auseinandersetzung mit Stereotypen und Vorurteilen im Schulkontext. | 1, 2, 3 |
+| HS oder FS | Kompetenzstandanalyse - QT Forschungs- und Berufsfeldorientierung | |
+| HS | Was wirkt? Evaluiere deinen Unterricht | 2, 3, 4 |
+| HS | Alle Antworten auf alle Fragen | 1, 2, 4 |
+| FS | Einleitung und Methode quantitativer Forschungsarbeiten schreiben | 1, 3 |
+| HS | Psychobiologischer Stress bei Lehrpersonen erkennen und vorbeugen | 1, 2, 3, 6 |
+
+: {tbl-colwidths="[16,66,18]"}
+
+Genauere Angaben zu den Lerngelegenheiten (Format, Termine, Rahmenbedingungen und Workload) finden sich auf Bios.
+
+## Bei Bedarf: Explizite Empfehlungen für die Wahl des Lernwegs
+
+Studierende können ihre Kompetenzen auch in entsprechend gelabelten Lerngelegenheiten anderer Module erweitern. 
+
+Zur Planung des individuellen Lernwegs wird empfohlen die im QT Forschungs- und Berufsfeldorientierung angebotene Kompetenzstandanalyse möglichst früh abzuschliessen.
+
+## Hinweis zum Leistungsnachweis
+
+Der Leistungsnachweis ist individuell, es wird keine strukturierte Variante angeboten. Es empfiehlt sich die Kompetenzstandanalyse möglichst früh abzuschliessen, da dort die Betreuungsperson zugewiesen wird.
+
+Genauere Angaben zum Leistungsnachweis (Angebot pro Kompetenzüberprüfungswoche, Details zum Format, Themen und Inhalte, Beurteilungskriterien) finden Sie auf Bios und auf Ilias.
+
+{{< pagebreak >}}
+
+# Empfehlungen für Lernwege im Querschnittsthema für Bachelorstudierende
+
+## Grundsätzliche Beschreibung des Lernangebots in 1-3 Sätzen
+
+Bereits im Bachelorstudium können Studierende grundlegende Kompetenzen für die Forschungs- und Berufsfeldorientierung erwerben. Dazu gehören das Recherchieren und Zitieren wissenschaftlicher Literatur, der Umgang mit Forschungsfragen und Methoden sowie die kritische Reflexion eigener Überzeugungen und des Berufshandelns.
+
+## Angebot der Lerngelegenheiten im QT in Tabellenform
+
+| Semester | im BA-Modul | Titel der Lerngelegenheit | Indikatoren (des BA-Moduls) |
+|---|---|---|---|
+| HS oder FS | Organisation und Forschung im schulischen Kontext | Ringvorlesung: Forschungsgrundlagen für Lehrpersonen: ein forschender Blick auf Schule, Bildung und Unterricht | 4, 5, 6 |
+| HS oder FS | Organisation und Forschung im schulischen Kontext | Vertiefungsworkshop zur Ringvorlesung: Forschungsgrundlagen für Lehrpersonen | 4, 5, 6 |
+| HS oder FS | Organisation und Forschung im schulischen Kontext | Quantitative Forschungsmethoden für Lehrpersonen | 4, 5, 6 |
+| HS | Organisation und Forschung im schulischen Kontext | Quantitative Forschung verstehen und interpretieren: Mythen und Fehlvorstellungen contra Evidenzbasierung von Schule und Unterricht | 4, 6 |
+| FS | Organisation und Forschung im schulischen Kontext | Erzähl mir, wie du die Welt siehst – Interviews als Brücke zwischen Erfahrung und Forschung | 4, 5 |
+| HS oder FS | Organisation und Forschung im schulischen Kontext | Wissenschaftliche Literatur finden, bearbeiten und verwalten | 6 |
+| HS oder FS | Organisation und Forschung im schulischen Kontext | Onlinekurs Recherchekompetenzen | 6 |
+| HS oder FS | Organisation und Forschung im schulischen Kontext | Selbstlerntutorial Literaturverwaltung mit Zotero | 6 |
+
+: {tbl-colwidths="[14,24,47,15]"}
+
+Genauere Angaben zu den Lerngelegenheiten (Format, Termine, Rahmenbedingungen und Workload) finden sich auf Bios.
+
+## Explizite Empfehlungen für die Wahl des Lernwegs für Bachelorstudierende
+
+Wer im Recherchieren und wissenschaftlichen Zitieren noch wenig Übung hat, kann mit *Wissenschaftliche Literatur finden, bearbeiten und verwalten* beginnen. Eine oder zwei forschungsmethodische Lerngelegenheiten im Bachelor schaffen eine Grundlage für das Masterstudium.
+
+## Verweis auf QT-Modul im integrierten Masterstudium bzw. im Master S1+
+
+Im integrierten Masterstudium und im Master S1+ können die Kompetenzen weiter vertieft werden.
+
+{{< pagebreak >}}
+
+# Empfehlungen für Lernwege im Querschnittsthema für Fachdiplomstudierende
+
+## Grundsätzliche Beschreibung des Lernangebots in 1-3 Sätzen
+
+Das Querschnittsthema «Forschungs- und Berufsfeldorientierung» ist im Studienplan für Fachdiplomstudierende nicht vorgesehen. Das Lernangebot des ingegrierten Masters kann freiwillig besucht werden, die Lerngelegenheit *Wissenschaftliches Arbeiten und Forschung in der pädagogischen Praxis* wird in diesem Fall explizit empfohlen.
+
+## Angebot der Lerngelegenheiten im QT in Tabellenform
+
+Es werden keine spezifischen Lerngelegenheiten aus den Fachdiplom-Modulen empfohlen.
+
+Genauere Angaben zu den Lerngelegenheiten (Format, Termine, Rahmenbedingungen und Workload) finden sich auf Bios.
+
+## Explizite Empfehlungen für die Wahl des Lernwegs für Fachdiplomstudierende
+
+Bei Interesse am Thema Forschungs- und Berufsfeldorientierung melden Sie sich beim Querschnittsthemenverantwortlichen.
+
+{{< pagebreak >}}
+
+# Empfehlungen für Lernwege im Querschnittsthema für Studierende im Master konsekutiv
+
+## Grundsätzliche Beschreibung des Lernangebots in 1-3 Sätzen
+
+Im konsekutiven Master muss das Querschnittsthema *Forschungs- und Berufsfeldorientierung* nicht zwingend abgedeckt werden. Das Lernangebot des ingegrierten Masters kann freiwillig besucht werden, die Lerngelegenheit *Wissenschaftliches Arbeiten und Forschung in der pädagogischen Praxis* wird in diesem Fall explizit empfohlen.
+
+## Angebot der Lerngelegenheiten im QT in Tabellenform
+
+Es werden keine spezifischen Lerngelegenheiten aus den MAkons-Modulen empfohlen.
+
+Genauere Angaben zu den Lerngelegenheiten (Format, Termine, Rahmenbedingungen und Workload) finden sich auf Bios.
+
+## Explizite Empfehlungen für die Wahl des Lernwegs für Studierende im MAkons
+
+Bei Interesse am Thema *Forschungs- und Berufsfeldorientierung* melden Sie sich beim Querschnittsthemenverantwortlichen.
+
+{{< pagebreak >}}
+
+# Empfehlungen für Lernwege im Querschnittsthema für Studierende im Master Stufenerweiterung
+
+
+## Grundsätzliche Beschreibung des Lernangebots in 1-3 Sätzen
+
+In der Stufenerweiterung wird *Forschungs- und Berufsfeldorientierung* im Modul *Masterarbeit* bearbeitet. Die hier aufgeführten Lerngelegenheiten können das wissenschaftliche Arbeiten und die Vorbereitung der Masterarbeit unterstützen.
+
+## Angebot der Lerngelegenheiten im QT in Tabellenform
+
+| Semester | im MA SE-Modul | Titel der Lerngelegenheit | Indikatoren (im MA_SE-Modul) |
+|---|---|---|---|
+| HS oder FS | Masterarbeit inkl. Querschnittsthema Forschungs- und Berufsfeldorientierung | Wissenschaftliches Arbeiten und Forschung in der pädagogischen Praxis | 1,2,3 |
+
+
+: {tbl-colwidths="[12,24,49,15]"}
+
+
+Genauere Angaben zu den Lerngelegenheiten (Format, Termine, Rahmenbedingungen und Workload) finden sich auf Bios.
+
+## Explizite Empfehlungen für die Wahl des Lernwegs für Studierende im Stufenerweiterungsstudierende
+
+Besuchen Sie die Lerngelegenheit *Wissenschaftliches Arbeiten und Forschung in der pädagogischen Praxis*.
+
+
+{{< pagebreak >}}
+
+# Empfehlungen für Lernwege im Querschnittsthema für Studierende eines Erweiterungsdiploms
+
+Quelle: [Porta-Empfehlungen für das Erweiterungsdiplom](https://porta.phbern.ch/content/page/666d79536a0fc53821d3dc7c).
+
+## Grundsätzliche Beschreibung des Lernangebots in 1-3 Sätzen
+
+Studierende eines Erweiterungsdiploms besitzen bereits ein Master S1-Lehrdiplom und erwerben die Unterrichtsbefähigung für ein zusätzliches Fach. Das Querschnittsthema *Forschungs- und Berufsfeldorientierung* ist für sie nicht verpflichtend; die Lerngelegenheiten aus dem integrierten Master können freiwillig besucht werden.
+
+## Angebot der Lerngelegenheiten im QT in Tabellenform
+
+Es werden keine spezifischen Lerngelegenheiten aus den EWD-Modulen empfohlen.
+
+
+Genauere Angaben zu den Lerngelegenheiten (Format, Termine, Rahmenbedingungen und Workload) finden sich auf Bios.
+
+Für die Anmeldung verweist Porta auf [helpdesk.is1@phbern.ch](mailto:helpdesk.is1@phbern.ch).
+
+## Explizite Empfehlungen für die Wahl des Lernwegs für Studierende eines Erweiterungsdiploms
+
+Bei Interesse am Thema *Forschungs- und Berufsfeldorientierung* melden Sie sich beim Querschnittsthemenverantwortlichen.
+
+{{< pagebreak >}}
+
+# Empfehlungen für Lernwege im Querschnittsthema für Studierende von Zusatzleistungen IHP
+
+
+## Grundsätzliche Beschreibung des Lernangebots in 1-3 Sätzen
+
+Studierende der Zusatzleistungen IHP streben einen Master in Heilpädagogik an und erbringen dafür vorbereitende Studienleistungen am Institut Sekundarstufe I. Das Querschnittsthema *Forschungs- und Berufsfeldorientierung* ist für sie nicht verpflichtend; die Lerngelegenheiten aus dem integrierten Master können freiwillig besucht werden.
+
+## Angebot der Lerngelegenheiten im QT in Tabellenform
+
+Es werden keine spezifischen Lerngelegenheiten aus den ZL-Modulen empfohlen.
+
+Genauere Angaben zu den Lerngelegenheiten (Format, Termine, Rahmenbedingungen und Workload) finden sich auf Bios.
+
+## Explizite Empfehlungen für die Wahl des Lernwegs für Studierende der Zusatzleistungen IHP
+
+Bei Interesse am Thema *Forschungs- und Berufsfeldorientierung* melden Sie sich beim Querschnittsthemenverantwortlichen.
+
+{{< pagebreak >}}
+
+# Anhang
+
+## Studiengänge und Studienpläne
+
+Die Porta-Empfehlungen verweisen auf folgende SP22-Studienpläne. «Eigenes Modul» bedeutet, dass das Querschnittsthema in der Modulübersicht als separates Modul ausgewiesen ist; in den übrigen Studiengängen wird es in andere Module, Lerngelegenheiten oder Leistungsnachweise integriert.
+
+| Studiengang in Porta | Status des QT Forschungs- und Berufsfeldorientierung | Studienplan | Kommentar |
+|---|---|---|---|
+| Bachelor | Bestandteil des integrierten Bachelor-/Masterstudienplans | [SP22-Studienplan integriertes BA-/Masterstudium](resources_free/studienplaene/20250201_SP22_Integriertes_BA-MA_Studienplan_IS1.pdf) | Kein separates QT-Modul ausgewiesen |
+| Master | Eigenes Modul, 5 ECTS | [SP22-Studienplan integriertes BA-/Masterstudium](resources_free/studienplaene/20250201_SP22_Integriertes_BA-MA_Studienplan_IS1.pdf) | Modul mit Kompetenz- und Indikatorenraster |
+| Master S1+ | Übernimmt grundsätzlich die Module des regulären Masters | [SP22-Studienplan integriertes BA-/Masterstudium](resources_free/studienplaene/20250201_SP22_Integriertes_BA-MA_Studienplan_IS1.pdf) | Gleicher Studienplan wie Master |
+| Konsekutiver Master | Kein eigenes Modul; Integration in andere Module und Lerngelegenheiten | [SP22-Studienplan konsekutiver Master](resources_free/studienplaene/20221028_SP22_Master_Konsekutiv_IS1.pdf) | Die Lerngelegenheiten bilden den QT-Bezug ab |
+| Stufenerweiterung | Kein eigenes Modul; Vertiefung insbesondere in der Masterarbeit | [SP22-Studienplan Master Stufenerweiterung](resources_free/studienplaene/20240801_SP22_Master-Stufenerweiterung_Studienplan_IS1.pdf) | QT-Bezug insbesondere über die Masterarbeit |
+| Erweiterungsdiplom | Nicht verpflichtend und nicht als eigenes Modul ausgewiesen | [SP22-Studienplan Erweiterungsdiplom](resources_free/studienplaene/20240801_SP22_Erweiterungsdiplom_Studienplan_IS1.pdf) | Lerngelegenheiten können freiwillig besucht werden |
+| Fachdiplom | Kein eigenes Modul; Integration in Lerngelegenheiten und Leistungsnachweise | [SP22-Studienplan Fachdiplom](resources_free/studienplaene/20240801_SP22_Fachdiplom_Studienplan_IS1.pdf) | QT-Bezug über Lerngelegenheiten und Leistungsnachweise |
+| Zusatzleistungen IHP | Kein eigener öffentlich verlinkter SP22-Studienplan gefunden | — | Studienplan online nicht auffindbar |
+
+## Kompetenzen und Indikatoren nach Studienplan
+
+Die folgende Kompetenzbeschreibung und die Indikatoren stammen aus dem Abschnitt «5.2.5 Querschnittsthemen» des [SP22-Studienplans des integrierten Bachelor- und Masterstudiums](resources_free/studienplaene/20250201_SP22_Integriertes_BA-MA_Studienplan_IS1.pdf). Das Modul Forschungs- und Berufsfeldorientierung umfasst im regulären Masterstudium 5 ECTS.
+
+### Forschungs- und Berufsfeldorientierung
+
+**Kompetenz:** Die Studierenden können Forschungsergebnisse und Fachliteratur korrekt rezipieren und wiedergeben. Sie sind bereit, eigene Anschauungen und Überzeugungen auf der Grundlage von neuen wissenschaftlichen Erkenntnissen in Frage zu stellen und ihr Berufs- und Unterrichtshandeln kritisch zu hinterfragen. Sie können klar definierte Fragestellungen entwickeln und methodologisch korrekt umsetzen. Sie kennen Möglichkeiten und Grenzen wissenschaftlicher Erkenntnisse.
+
+**Indikatoren:** Die Studierenden
+
+- vertiefen den korrekten Umgang mit wissenschaftlicher Fachliteratur nach wissenschaftlichen Standards (Recherchieren, Rezipieren und Zitieren).
+- begleiten die eigene Berufsausübung und professionelle Entwicklung fragend-entwickelnd und kritisch-reflexiv. Sie sind offen für neue Informationen, hinterfragen ihre Praxis vor dem Hintergrund unterschiedlicher wissenschaftlicher Ansätze und Modelle, ordnen eigene pädagogische Überzeugungen ein und stellen diese auch kritisch in Frage.
+- verwenden eine klare, präzise Sprache in allen Fächern, wenden forschungsspezifische sowie fachwissenschaftliche Begriffe korrekt an und argumentieren und interpretieren theorie- und datenbasiert.
+- gewinnen selber methodisch gestützt wissenschaftliche Erkenntnisse. Sie entwickeln klar definierte Fragestellungen, wählen Forschungsmethoden aus, die angesichts der vorhandenen Ressourcen und Rahmenbedingungen bewältigbar sind, wenden diese korrekt an und können die Ergebnisse interpretieren.
+- widmen sich vertieft Fragen des Umgangs mit Daten (z. B. Open Access, Datenschutz, Ethik, Archivierung, Big Data, Kommunikation/Austausch).
+- setzen sich mit Voraussetzungen, Zielen, Methoden und Grenzen von Wissenschaft auseinander. Sie verstehen Wissenschaft nicht als fertiges und festes Lehrgebäude, sondern reflektieren Fach- und Wissenschaftsparadigmen und die ihnen zugrundeliegenden Werte und Grundannahmen kritisch.
+
+## Informationen der Porta-Landing-Page
+
+::: {.callout-note title="Porta-Text"}
+
+Im Querschnittsthema «Forschungs- und Berufsfeldorientierung» lernen Sie, Forschungsergebnisse und Fachliteratur korrekt zu rezipieren und wiederzugeben, eigene Anschauungen und Überzeugungen auf der Grundlage von neuen wissenschaftlichen Erkenntnissen in Frage zu stellen und ihr Berufs- und Unterrichtshandeln kritisch zu hinterfragen.
+
+### Welche Indikatoren werden mit dem Querschnittsthema abgedeckt?
+
+Die Studierenden
+
+- vertiefen den korrekten Umgang mit wissenschaftliche Fachliteratur nach wissenschaftlichen Standards (recherchieren, rezipieren und zitieren).
+- begleiten die eigene Berufsausübung und professionelle Entwicklung fragend-entwickelnd und kritisch-reflexiv. Sie sind offen für neue Informationen, hinterfragen ihre Praxis vor dem Hintergrund unterschiedlicher wissenschaftlicher Ansätze und Modelle, ordnen eigene pädagogische Überzeugungen ein und stellen diese auch kritisch in Frage.
+- verwenden eine klare, präzise Sprache in allen Fächern, wenden forschungsspezifische sowie fachwissenschaftliche Begriffe korrekt an und argumentieren und interpretieren theorie- und datenbasiert.
+- gewinnen selbst methodisch gestützt wissenschaftliche Erkenntnisse. Sie entwickeln klar definierte Fragestellungen, wählen Forschungsmethoden aus, die angesichts der vorhandenen Ressourcen und Rahmenbedingungen bewältigbar sind, wenden diese korrekt an und können die Ergebnisse interpretieren.
+- widmen sich vertieft Fragen des Umgangs mit Daten (z. B. Open Access, Datenschutz, Ethik, Archivierung, Big Data, Kommunikation/Austausch).
+- setzen sich mit Voraussetzungen, Zielen, Methoden und Grenzen von Wissenschaft auseinander. Sie verstehen Wissenschaft nicht als fertiges und festes Lehrgebäude, sondern reflektieren Fach- und Wissenschaftsparadigmen und die ihnen zugrundliegenden Werte und Grundannahmen kritisch.
+
+### Häufig gestellte Fragen
+
+#### Ich werde Lehrperson und strebe keine Wissenschaftskarriere an. Weshalb ist das Querschnittsthema Forschungs- und Berufsfeldorientierung trotzdem für mich wichtig?
+
+Es gibt nichts Praktischeres als eine gute Theorie. Gute theoretische Konzepte und Modelle helfen Ihnen ganz konkrete Herausforderungen des Schullalltags erfolgreich zu bewältigen.
+
+#### Weshalb muss ich wissen, wie man richtig zitiert?
+
+Sie schreiben einen tollen Text und ich möchte einen zugrundeliegenden Artikel lesen. Zitieren ist ein Dienst an den Lesenden, damit sie den Text aufgrund Ihrer Angaben dann auch wirklich finden. Ich kann ja schlecht in die Bibliothek gehen und fragen: «Haben Sie so ein Buch mit einem roten Umschlag, in dem es um jugendliche Entwicklung geht?» Zudem ist es nicht nett, sich mit fremden Federn zu schmücken und fremde Ideen als die eigenen zu verkaufen. Das nennt sich Plagiat.
+
+#### Sind mit dem Besuch von Querschnittsthemenveranstaltungen im Bereich «Forschungs- und Berufsfeldorientierung» auch Risiken verbunden?
+
+Ja durchaus. Es besteht die nicht zu unterschätzende Gefahr, dass Sie lieb gewonnene Überzeugungen wie «Wissenschaft ist öde, nutzlos und abgehoben» aufgeben müssen.
+
+Für Format, Termine, Rahmenbedingungen und Workload verweist Porta auf [Bios](https://bios.phbern.ch/). Im öffentlichen Anlassverzeichnis lassen sich Lerngelegenheiten mit dem Label «Forschungs- und Berufsfeldorientierung» suchen. Die QT-ILIAS-Seite ist [hier](https://ilias.phbern.ch/goto_phbern_crs_1789270.html) verlinkt.
+
+:::
+
+## Aktuelle Ausschreibung in Bios
+
+Zum Stand der Abfrage vom 18. September 2026 war im Bachelor folgende Lerngelegenheit ausgeschrieben:
+
+| Semester | Kürzel | Lerngelegenheit | Modul |
+|---|---|---|---|
+| HS | S1_Organisation.LG.15_HS26 | Wissenschaftliche Literatur finden, bearbeiten und verwalten | Organisation und Forschung im schulischen Kontext |
+
+Die Ausschreibung findet am Mittwoch, 7. Oktober 2026, von 09:00 bis 13:00 Uhr statt. Für das FS27 war unter diesem Titel im öffentlichen Verzeichnis keine Ausschreibung vorhanden. Quelle: [öffentliches Anlassverzeichnis von Bios](https://bios.phbern.ch/oeffentliches-anlassverzeichnis), Abfrage vom 18. September 2026.

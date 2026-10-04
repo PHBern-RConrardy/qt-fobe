@@ -1,0 +1,47 @@
+---
+title: "Modulablaufdiagramm"
+lang: de-CH
+format: html
+---
+
+```{mermaid}
+stateDiagram-v2
+state ParallelStart <<fork>>
+state ParallelEnd <<join>>
+state Betreuungsweg <<choice>>
+
+[*] --> ParallelStart
+ParallelStart --> Betreuungsweg: Betreuung für den LNW organisieren
+ParallelStart --> Lerngelegenheiten
+
+Betreuungsweg --> Bios: mit Kosta
+Bios : Bios-Webseite, für die Kosta anmelden
+Bios --> Kosta: Kompetenzstandanalyse durchführen
+Kosta : Kompetenzstandanalyse (Kosta)
+Kosta --> BetreuungKosta: Betreuung für den LNW wird zugewiesen
+BetreuungKosta --> MailKosta: Mail an Betreuung, QTV in Cc
+MailKosta --> PDF: letzte PDF-Seite anhängen
+PDF : Kosta-PDF, letzte Seite
+
+Betreuungsweg --> QTV: exklusiv ohne Kosta, Betreuung per Mail anfragen
+QTV --> KeineKosta: keine Kosta durchführen
+KeineKosta --> BetreuungOhneKosta: Betreuung für den LNW wird zugewiesen
+BetreuungOhneKosta --> MailOhneKosta: Mail an Betreuung, QTV in Cc
+MailOhneKosta --> Hinweis: erwähnen, dass keine Kosta gemacht wurde
+
+PDF --> Direktbetreuung
+Hinweis --> Direktbetreuung
+Direktbetreuung --> Vereinbarung: Betreuung und Studi arbeiten allein weiter
+Vereinbarung --> ILIAS: Vereinbarung ausfüllen
+ILIAS : ILIAS, Vereinbarung annehmen
+ILIAS --> AnmeldungLNW: Studi meldet sich für den LNW an
+AnmeldungLNW --> Beurteilung: bis Ende der K-Woche, Prüfungswoche
+Beurteilung --> Ergebnis: bestanden oder nicht bestanden
+Ergebnis --> ParallelEnd
+
+Lerngelegenheiten: vor oder nach der Kosta, üblicherweise danach
+Lerngelegenheiten --> ParallelEnd
+ParallelEnd --> [*]
+```
+
+[Bios: öffentliches Anlassverzeichnis](https://bios.phbern.ch/oeffentliches-anlassverzeichnis){target="_blank"} · [QT-ILIAS-Kursseite](https://ilias.phbern.ch/goto_phbern_crs_1789270.html){target="_blank"}

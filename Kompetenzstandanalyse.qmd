@@ -1,0 +1,205 @@
+---
+title: "Kompetenzstandanalyse Querschnittsthema Forschungs- und Berufsfeldorientierung"
+subtitle: "Einschätzung Ihrer Kompetenzen"
+author: "Institut Sekundarstufe I"
+format: phbern-docx
+---
+
+Die Standortbestimmung dient der formativen Begleitung von Lernprozessen. Sie ist eine Voraussetzung für den erfolgreichen Abschluss des Moduls.
+
+Ziel Ihrer Standortbestimmung für das Mastermodul FOBE ist,
+
+- Ihre bereits erworbenen Kompetenzen im Bereich der Forschungs- und Berufsfeldorientierung abzubilden und
+- eine persönliche Schlussfolgerung daraus zu formulieren.
+
+Mit dieser Standortbestimmung dokumentieren Sie
+
+- Ihren Kompetenzerwerb, indem Sie Wissensfragen (objektiv) und Einschätzungsfragen (subjektiv) beantworten.
+- Ihre bisher besuchten Lerngelegenheiten mit dem QT Label FOBE und
+- die subjektive Wahrnehmung des eigenen Kompetenzstandes auf Basis der Modulindikatoren.
+
+# Wissens- und Einschätzungsfragen
+
+Im Folgenden finden Sie sechs Aufgaben, welche sich jeweils auf einen Indikator des Moduls beziehen. Das ist keine Prüfung. Die Aufgaben sollen Ihnen erste Hinweise geben, in welchen Bereichen Sie bereits über Kenntnisse verfügen und welche Bereiche noch Neuland sind. Nehmen Sie sich für die Bearbeitung der Standortbestimmung 120 Minuten Zeit.
+
+# Standortbestimmung auf Basis der Modulindikatoren
+
+Bearbeiten Sie zuerst die Wissens- und Einschätzungsfragen. Füllen Sie danach das Raster zur Kompetenzabbildung aus und schätzen Sie Ihre Kompetenzen (im Hinblick auf die Modulindikatoren) auf einer Skala von (--) «keine Kenntnisse» bis (++) «vertiefte Kenntnisse» ein. Begründen Sie an relevanten Stellen Ihre entsprechende Einschätzung. Sie haben dafür das Feld «eigene Anmerkungen» zur Verfügung.
+
+## Verwendung dieser Standortbestimmung
+
+Bringen Sie diese Standortbestimmung (inkl. Bearbeitung der Wissens- und Einschätzungsfragen) an Besprechungen für die Gestaltung Ihres Lernweges mit. Sie bildet das Fundament für unsere Beratungstätigkeit im individualisierten Kompetenzerwerb.
+
+# Aufgaben zu den Modulindikatoren
+
+## Indikator 1
+
+Die Studierenden vertiefen den korrekten Umgang mit wissenschaftlicher Fachliteratur nach wissenschaftlichen Standards (recherchieren, rezipieren und zitieren).
+
+**Aufgabe 1:** Sie möchten die zwei Werke zitieren (vgl. Abbildungen). Finden Sie in den Abbildungen alle notwendigen Elemente für eine vollständige Referenz nach APA 7. Führen Sie die korrekten Zitierweisen in der Tabelle auf.
+
+![Teachers’ Emotional Exhaustion](resources_free/Teachers_Emotional_Exhaustion.png)
+
+![Stärke statt Macht](resources_free/Staerke_statt_Macht.png)
+
+| Quellenangaben | Teachers’ Emotional Exhaustion | Stärke statt Macht |
+|---|---|---|
+| Im Text (Erstnennung der Quelle) |  |  |
+| Im Text (spätere Nennungen der Quelle) |  |  |
+| Im Literaturverzeichnis |  |  |
+
+## Indikator 2
+
+Die Studierenden begleiten die eigene Berufsausübung und professionelle Entwicklung fragend-entwickelnd und kritisch-reflexiv. Sie sind offen für neue Informationen, hinterfragen ihre Praxis vor dem Hintergrund unterschiedlicher wissenschaftlicher Ansätze und Modelle, ordnen eigene pädagogische Überzeugungen ein und stellen diese auch kritisch in Frage.
+
+**Aufgabe 2:** Sie besuchen eine Klasse und merken, dass es der Lehrperson schwerfällt, die Klasse zu führen. Die Lehrperson berichtet, sie habe eine sehr schwierige Klasse mit vielen verhaltensauffälligen Jugendlichen, die eine straffe Führung bräuchten. Man dürfe sich mit der Klasse nicht auf eine Beziehung einlassen, da die Schüler*innen ansonsten die Autorität der Lehrperson in Frage stellen würden. Wie beurteilen Sie die Aussage vor dem Hintergrund Ihnen bekannter Theorien und Modelle?
+
+Antwort:
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+## Indikator 3
+
+Die Studierenden verwenden eine klare, präzise Sprache in allen Fächern, wenden forschungsspezifische sowie fachwissenschaftliche Begriffe korrekt an und argumentieren und interpretieren theorie- und datenbasiert.
+
+**Aufgabe 3:** Man sagt immer wieder, positive Emotionen würden den Lernerfolg fördern. Doch welche der folgenden Definitionen von Emotion ist wissenschaftlich korrekt? Kreuzen Sie an und begründen Sie die gewählte Antwort.
+
+- ☐ Emotion ist ein Gefühl.
+- ☐ Emotion beinhaltet sowohl das Gefühl wie auch biologische Prozesse.
+- ☐ Emotion ist eine Stimmung.
+
+Begründung:
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+## Indikator 4
+
+Die Studierenden gewinnen selbstständig methodisch gestützt wissenschaftliche Erkenntnisse. Sie entwickeln klar definierte Fragestellungen, wählen Forschungsmethoden aus, die angesichts der vorhandenen Ressourcen und Rahmenbedingungen bewältigbar sind, wenden diese korrekt an und können die Ergebnisse interpretieren.
+
+**Aufgabe 4:** Sie möchten untersuchen, ob der gezielte Einsatz von Routinen zu Beginn der Unterrichtsstunde die Unterrichtsruhe in einer 8. Klasse fördert.
+
+Formulieren Sie ein kleines, methodisch gestütztes Forschungsdesign, mit dem Sie diese Fragestellung untersuchen könnten. Gehen Sie dabei auf folgende Punkte ein:
+
+- Ihre Forschungsfrage
+- die gewählte Methode (quantitativ, qualitativ oder mixed-methods) und warum Sie diese gewählt haben
+- die untersuchte Population/Stichprobe
+- ein konkretes Vorgehen zur Datenerhebung (z. B. Beobachtung, Interviews, Fragebögen, Videoanalyse)
+- Einschätzung der Umsetzbarkeit unter realistischen Bedingungen (Zeit, Zugang, Aufwand)
+- mögliche Interpretationsansätze für Ihre Ergebnisse
+
+Antwort:
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+## Indikator 5
+
+Die Studierenden widmen sich vertieft Fragen des Umgangs mit Daten (z. B. Open Access, Datenschutz, Ethik, Archivierung, Big Data, Kommunikation/Austausch).
+
+**Aufgabe 5:** Dürfen Sie an Ihrer Klasse Fotos von Schülerinnen und Schülern machen und auf die Schulwebseite stellen? Begründen Sie Ihre Antwort.
+
+Antwort:
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+## Indikator 6
+
+Die Studierenden setzen sich mit Voraussetzungen, Zielen, Methoden und Grenzen von Wissenschaft auseinander. Sie verstehen Wissenschaft nicht als fertiges und festes Lehrgebäude, sondern reflektieren Fach- und Wissenschaftsparadigmen und die ihnen zugrundeliegenden Werte und Grundannahmen kritisch.
+
+**Aufgabe 6: Besuchte Lerngelegenheiten**
+
+In welchen Veranstaltungen haben Sie sich bisher mit Voraussetzungen, Zielen, Methoden und Grenzen der Wissenschaft auseinandergesetzt?
+
+Führen Sie hier alle Lerngelegenheiten auf, die sich mit solchen Fragen auseinandergesetzt haben. Führen Sie zudem alle mit dem QT FOBE gelabelten Lerngelegenheiten auf, die Sie besucht haben.
+
+- ................................................................................................
+- ................................................................................................
+- ................................................................................................
+
+# Standortbestimmung auf Basis der Modulindikatoren
+
+Vorname und Name: ______________________________________________________________
+
+Masterstudiengang: _____________________________________________________________
+
+Kreuzen Sie im Raster Ihre Einschätzung zum jeweiligen Teilbereich des Indikators auf einer Skala von (--) «keine Kenntnisse» bis (++) «vertiefte Kenntnisse» an.
+
+**Tab. 1: Raster zur Kompetenzabbildung**
+
+| Tangierte Indikatoren | Indikatorenbereiche | Themen/Schwerpunkte/Fertigkeiten | -- | - | + | ++ | Eigene Anmerkungen |
+|---|---|---|---|---|---|---|---|
+| 1 | Korrekter Umgang mit Fachliteratur nach wissenschaftlichen Standards | Ich kann Fachliteratur zielgerichtet recherchieren. | ☐ | ☐ | ☐ | ☐ |  |
+| 1 | Korrekter Umgang mit Fachliteratur nach wissenschaftlichen Standards | Ich kann Fachliteratur rezipieren und verarbeiten. | ☐ | ☐ | ☐ | ☐ |  |
+| 1 | Korrekter Umgang mit Fachliteratur nach wissenschaftlichen Standards | Ich kann korrekt zitieren. | ☐ | ☐ | ☐ | ☐ |  |
+| 1 | Korrekter Umgang mit Fachliteratur nach wissenschaftlichen Standards | Ich kenne Herausforderungen bei der Nutzung von KI-Tools im Umgang mit Fachliteratur. | ☐ | ☐ | ☐ | ☐ |  |
+| 2 | Die eigene Berufsausübung und professionelle Entwicklung fragend-entwickelnd und kritisch-reflexiv begleiten | Es ist mir schon oft passiert, dass ich pädagogische Überzeugungen in Frage stellen musste. | ☐ | ☐ | ☐ | ☐ |  |
+| 2 | Die eigene Berufsausübung und professionelle Entwicklung fragend-entwickelnd und kritisch-reflexiv begleiten | Ich weiss, wie ich auf Basis von Forschungsergebnissen meinen Unterricht entwickeln und reflektieren kann. | ☐ | ☐ | ☐ | ☐ |  |
+| 2 | Hinterfragen ihrer Praxis vor dem Hintergrund unterschiedlicher wissenschaftlicher Ansätze und Modelle | Hin und wieder hinterfrage ich meine eigene Praxis auf Grund neuer Konzepte, Modelle und Theorien. | ☐ | ☐ | ☐ | ☐ |  |
+| 2 | Eigene pädagogische Überzeugungen einordnen und diese auch kritisch in Frage stellen | Ich bin in der Lage, meine professionellen Überzeugungen (Beliefs) darzulegen und zu begründen. | ☐ | ☐ | ☐ | ☐ |  |
+| 2 | Eigene pädagogische Überzeugungen einordnen und diese auch kritisch in Frage stellen | Ich kann meine pädagogischen Überzeugungen vor dem Hintergrund verschiedener pädagogischer Paradigmen reflektieren. | ☐ | ☐ | ☐ | ☐ |  |
+| 3 | Verwenden einer klaren, präzisen Sprache in allen Fächern | Ich nutze meine (Fach-)Sprachkompetenz (mündlich/schriftlich) zielgerichtet und bewusst in der Unterrichtspraxis. | ☐ | ☐ | ☐ | ☐ |  |
+| 3 | Korrekte Anwendung forschungsspezifischer sowie fachwissenschaftlicher Begriffe | Im Studium wende ich fachwissenschaftliche Begriffe korrekt an. | ☐ | ☐ | ☐ | ☐ |  |
+| 3 | Korrekte Anwendung forschungsspezifischer sowie fachwissenschaftlicher Begriffe | Im Studium wende ich forschungsspezifische Begriffe korrekt an. | ☐ | ☐ | ☐ | ☐ |  |
+| 3 | Theorie- und datenbasiert argumentieren und interpretieren | Ich kann recherchieren und argumentieren, was eine passende Theorie zu einer Forschungsfrage ist. | ☐ | ☐ | ☐ | ☐ |  |
+| 3 | Theorie- und datenbasiert argumentieren und interpretieren | Ich kann recherchieren und argumentieren, was passende Daten zu einer Forschungsfrage sind. | ☐ | ☐ | ☐ | ☐ |  |
+| 4 | Entwicklung klar definierter Fragestellungen; Forschungsmethoden auswählen | Ich kann eine eigene Forschungsfrage entwickeln und formulieren. | ☐ | ☐ | ☐ | ☐ |  |
+| 4 | Entwicklung klar definierter Fragestellungen; Forschungsmethoden auswählen | Ich kann passende Forschungsmethoden auswählen, um Fragestellungen zu beantworten. | ☐ | ☐ | ☐ | ☐ |  |
+| 4 | Entwicklung klar definierter Fragestellungen; Forschungsmethoden auswählen | Ich kann die gewählten Forschungsmethoden begründen. | ☐ | ☐ | ☐ | ☐ |  |
+| 4 | Forschungsmethoden korrekt anwenden und Ergebnisse interpretieren | Ich kann quantitative Methoden der Sozialforschung zielgerichtet einsetzen und Resultate korrekt interpretieren. | ☐ | ☐ | ☐ | ☐ |  |
+| 4 | Forschungsmethoden korrekt anwenden und Ergebnisse interpretieren | Ich kann qualitative Methoden der Sozialforschung zielgerichtet einsetzen und Resultate korrekt interpretieren. | ☐ | ☐ | ☐ | ☐ |  |
+| 5 | Sich vertieft Fragen des Umgangs mit Daten widmen | Ich kenne die gesetzlichen Vorgaben zum Datenschutz, die ich als Lehrperson beachten muss. | ☐ | ☐ | ☐ | ☐ |  |
+| 5 | Sich vertieft Fragen des Umgangs mit Daten widmen | Ich kenne ethische Herausforderungen im Umgang mit personenbezogenen Daten. | ☐ | ☐ | ☐ | ☐ |  |
+| 6 | Voraussetzungen, Ziele, Methoden und Grenzen von Wissenschaft | Ich kenne die Grenzen von wissenschaftlichem Erkenntnisgewinn und der Interpretation von Daten und berücksichtige diese in meinen Argumentationen. | ☐ | ☐ | ☐ | ☐ |  |
+
+# Schlussfolgerung für Ihre Planung des Mastermoduls
+
+Um die Modulkompetenz zu erreichen, ist eine Auseinandersetzung mit allen Indikatoren erforderlich.
+
+- Welche besonderen Vorkenntnisse besitzen Sie?
+
+Antwort:
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+- Welche Themen und Schwerpunkte interessieren Sie?
+
+Antwort:
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+- Wie verteilen Sie die 150 Arbeitsstunden (5 ECTS) auf Lerngelegenheiten, selbstständiges Arbeiten im Materialraum und auf den Leistungsnachweis?
+
+Antwort:
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+- Skizzieren Sie einen Vorschlag für Ihren Leistungsnachweis.
+
+Antwort:
+
+________________________________________________________________________________
+
+________________________________________________________________________________

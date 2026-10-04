@@ -1,0 +1,17 @@
+---
+title: "Studienpläne SP22"
+description: "Öffentlich verlinkte Studienpläne zu den Studiengängen mit Lerngelegenheiten im QT Forschungs- und Berufsfeldorientierung."
+format: html
+---
+
+Die Dateien stammen von den öffentlich zugänglichen Studiengangsseiten der PHBern (Abruf: 18. September 2026).
+
+| Studiengang | Studienplan |
+|---|---|
+| Integriertes Bachelor- und Masterstudium; regulärer Master; Master S1+ | [PDF](resources_free/studienplaene/20250201_SP22_Integriertes_BA-MA_Studienplan_IS1.pdf) ([Quelle](https://www.phbern.ch/studium/sekundarstufe-i/studienuebersicht/integriertes-bachelor-und-masterstudium)) |
+| Konsekutiver Master | [PDF](resources_free/studienplaene/20221028_SP22_Master_Konsekutiv_IS1.pdf) ([Quelle](https://www.phbern.ch/studium/sekundarstufe-i/studienuebersicht/konsekutiver-master)) |
+| Master Stufenerweiterung | [PDF](resources_free/studienplaene/20240801_SP22_Master-Stufenerweiterung_Studienplan_IS1.pdf) ([Quelle](https://www.phbern.ch/studium/sekundarstufe-i/studienuebersicht/master-stufenerweiterung)) |
+| Fachdiplom | [PDF](resources_free/studienplaene/20240801_SP22_Fachdiplom_Studienplan_IS1.pdf) ([Quelle](https://www.phbern.ch/studium/sekundarstufe-i/studienuebersicht/fachdiplom)) |
+| Erweiterungsdiplom | [PDF](resources_free/studienplaene/20240801_SP22_Erweiterungsdiplom_Studienplan_IS1.pdf) ([Quelle](https://www.phbern.ch/studium/sekundarstufe-i/studienuebersicht/erweiterungsdiplom)) |
+
+Für die auf Porta ebenfalls aufgeführten **Zusatzleistungen IHP** ist auf der öffentlichen Studiengangsseite kein eigener SP22-Studienplan verlinkt.

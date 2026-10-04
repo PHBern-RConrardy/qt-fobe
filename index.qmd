@@ -1,0 +1,23 @@
+---
+title: "QT-Forschung"
+format: html
+listing:
+  contents:
+    - "*.qmd"
+    - "!index.qmd"
+    - "!Modulablaufdiagramm.qmd"
+    - "*/*.qmd"
+  type: table
+  fields: [title, subtitle, description]
+  sort: "title"
+  sort-ui: false
+  filter-ui: false
+---
+
+Dieses Produkt ist in einem Kontext des Lernens an der PHBern entstanden.
+
+## Workflow durchs Modul Forschung und Digitalität
+
+<iframe src="Modulablaufdiagramm.html" title="Modulablaufdiagramm" width="100%" height="850" style="border: 0;"></iframe>
+
+[Modulablaufdiagramm separat öffnen](Modulablaufdiagramm.html)
