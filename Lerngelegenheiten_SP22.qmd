@@ -10,7 +10,7 @@ toc-depth: 1
 institut: Sekundarstufe I
 ---
 
-Stand: 2. Oktober 2026. Die Studiengangsempfehlungen stammen aus [Porta](https://porta.phbern.ch/content/page/6617f355f26ed250c56595a1); die Bachelor-Lerngelegenheiten wurden anhand der ergänzten Liste vom 2. Oktober 2026 aktualisiert. Die Gliederung folgt der Vorlage «Empfehlungen von Lernwegen nach Studiengängen». Ein Gedankenstrich in der Spalte «Indikatoren» bedeutet, dass in den vorliegenden Angaben keine Zuordnung ausgewiesen ist.
+
 
 {{< pagebreak >}}
 
@@ -131,7 +131,7 @@ In der Stufenerweiterung wird *Forschungs- und Berufsfeldorientierung* im Modul 
 
 | Semester | im MA SE-Modul | Titel der Lerngelegenheit | Indikatoren (im MA_SE-Modul) |
 |---|---|---|---|
-| HS oder FS | Masterarbeit inkl. Querschnittsthema Forschungs- und Berufsfeldorientierung | Wissenschaftliches Arbeiten und Forschung in der pädagogischen Praxis | 1,2,3 |
+| HS oder FS | Masterarbeit inkl. Querschnittsthema Forschungs- und Berufsfeldorientierung | Wissenschaftliches Arbeiten und Forschung in der pädagogischen Praxis | 3 |
 
 
 : {tbl-colwidths="[12,24,49,15]"}
@@ -160,8 +160,6 @@ Es werden keine spezifischen Lerngelegenheiten aus den EWD-Modulen empfohlen.
 
 
 Genauere Angaben zu den Lerngelegenheiten (Format, Termine, Rahmenbedingungen und Workload) finden sich auf Bios.
-
-Für die Anmeldung verweist Porta auf [helpdesk.is1@phbern.ch](mailto:helpdesk.is1@phbern.ch).
 
 ## Explizite Empfehlungen für die Wahl des Lernwegs für Studierende eines Erweiterungsdiploms
 
