@@ -178,3 +178,36 @@ html.bruegel-vollbild .reveal :is(.slide-logo, .slide-number, .footer),
   margin: 0;
 }
 
+
+/* Forschungsprivileg: Buchstabe e mit nummerierten Voraussetzungen. */
+.reveal .forschungsartikel {
+  font-size: 26px;
+  line-height: 1.22;
+}
+.reveal .forschungsartikel > p:first-of-type + p {
+  padding-right: 130px;
+}
+.reveal .forschungsartikel p {
+  margin: 0 0 15px;
+}
+.reveal .forschungsartikel > ol {
+  display: block;
+  margin: 0 0 0 1.5em;
+  padding-left: 0.3em;
+}
+.reveal .forschungsartikel > ol > li::marker {
+  content: counter(list-item, lower-alpha) ". ";
+}
+.reveal .forschungsartikel ol ol {
+  display: block;
+  list-style-type: decimal;
+  margin: 12px 0 0 1.4em;
+  padding-left: 0.3em;
+}
+.reveal .forschungsartikel ol ol > li::marker {
+  content: counter(list-item, decimal) ". ";
+}
+.reveal .forschungsartikel li {
+  padding-left: 0.2em;
+  margin-bottom: 0.4em;
+}
