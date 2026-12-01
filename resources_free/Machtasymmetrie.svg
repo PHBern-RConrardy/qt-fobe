@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 844" role="img" aria-labelledby="titel">
+<title id="titel">Machtasymmetrie: zwei unterschiedlich hohe Balken mit markiertem Machtunterschied</title>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="black"/></marker>
+</defs>
+<g fill="none" stroke="black" stroke-width="5">
+<path d="M219 695 V105" marker-end="url(#pfeil)"/>
+<path d="M219 695 H1210" marker-end="url(#pfeil)"/>
+</g>
+<g fill="black">
+<rect x="408" y="256" width="189" height="439"/>
+<rect x="844" y="588" width="189" height="107"/>
+</g>
+<path d="M939 260 V584" fill="none" stroke="black" stroke-width="6" stroke-dasharray="6 7" marker-start="url(#pfeil)" marker-end="url(#pfeil)"/>
+<g font-family="Arial, sans-serif" font-size="50" fill="black">
+<text x="56" y="154">Macht</text>
+<text x="978" y="441">Machtasymmetrie</text>
+</g>
+</svg>

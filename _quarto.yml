@@ -1,5 +1,7 @@
 project:
   type: website
+  post-render:
+    - _extensions/PHBern-RConrardy/phbern/export-pdf.ts
   resources:
     - resources_free/**
     - resources_non_free/**

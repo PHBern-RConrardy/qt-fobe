@@ -1,0 +1,557 @@
+---
+title: "Wissenschaftliches Arbeiten und Forschung in der pädagogischen Praxis"
+subtitle: "Datenschutz"
+format: phbern-revealjs
+css: Datenschutz.css
+nocite: |
+  @bjStaatenliste2026
+  @bz2026cyberangriff
+  @bruegel1562triumph
+  @moph2020groceries
+references:
+  - id: bruegel1562triumph
+    type: graphic
+    author:
+      - family: Bruegel
+        given: Pieter
+        suffix: der Ältere
+    title: "Der Triumph des Todes"
+    issued:
+      date-parts: [[1562]]
+    medium: "Öl auf Holz"
+    publisher: "Museo Nacional del Prado"
+    URL: "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg"
+    accessed:
+      date-parts: [[2026, 12, 1]]
+    note: "Entstanden ca. 1562. Bildreproduktion über Wikimedia Commons; Public Domain."
+  - id: moph2020groceries
+    type: graphic
+    author:
+      - literal: "Ministry of Public Health, Qatar"
+    title: "Washing & Storing Groceries"
+    issued:
+      date-parts: [[2020]]
+    medium: "Infografik"
+    publisher: "ILoveQatar.net"
+    URL: "https://www.iloveqatar.net/coronavirus/guideTips/tips-how-to-wash-store-groceries-protect-against-covid-19"
+    accessed:
+      date-parts: [[2026, 12, 1]]
+    note: "Veröffentlicht im Artikel von Darlene am 21. April 2020. Originalquelle: Ministry of Public Health, Qatar."
+  - id: bz2026cyberangriff
+    type: article-newspaper
+    title: "Cyberangriff trifft Softwarefirma der kantonalen Pensionskassen"
+    container-title: "Berner Zeitung"
+    issued:
+      date-parts: [[2026, 10, 9]]
+    URL: "https://www.bernerzeitung.ch/cyberangriff-auf-pensionskassen-bund-ermittelt-283854629886"
+    note: "Aktualisierungsdatum laut bereitgestelltem Bildschirmausschnitt."
+  - id: bjStaatenliste2026
+    type: webpage
+    author:
+      - literal: "Bundesamt für Justiz"
+    title: "Schweizerische Anerkennung von Staaten, die einen angemessenen Datenschutz gewährleisten"
+    issued:
+      date-parts: [[2026, 2, 5]]
+    accessed:
+      date-parts: [[2026, 12, 1]]
+    URL: "https://www.bj.admin.ch/de/schweizerische-anerkennung-von-staaten-die-einen-angemessenen-datenschutz-gewaehrleisten"
+    note: "Tabellenstand: 15. September 2024."
+---
+
+## 
+
+```{=html}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2397 701" style="display:block;width:100%;height:auto;margin:0 auto 24px" role="img" aria-labelledby="datenschutz-titel">
+<title id="datenschutz-titel">Datenschutz: Datenschutz, Datenschutzrecht mit DSG und KDSG sowie Datensicherheit</title>
+<g fill="#F0EFCD">
+<rect x="0" y="283" width="633" height="231" rx="39"/>
+<rect x="688" y="283" width="880" height="231" rx="39"/>
+<rect x="1623" y="283" width="770" height="231" rx="39"/>
+<rect x="688" y="543" width="394" height="133" rx="22"/>
+<rect x="1137" y="542" width="436" height="134" rx="22"/>
+</g>
+<rect x="0" y="2" width="2393" height="231" rx="39" fill="#CDCC99"/>
+<g fill="#000" font-family="Arial, sans-serif" font-size="92" text-anchor="middle">
+<text x="1196.5" y="152">Datenschutz</text>
+<text x="316.5" y="432">Datenschutz</text>
+<text x="1128" y="432">Datenschutzrecht</text>
+<text x="2008" y="432">Datensicherheit</text>
+<text x="885" y="637" font-size="73">DSG</text>
+<text x="1355" y="636" font-size="73">KDSG</text>
+</g>
+</svg>
+```
+
+:::: {.columns}
+
+::: {.column width="30%"}
+![](soco-st/492710_various-races-cropped.svg){fig-alt="Verschiedene Personen" width="90%"}
+:::
+
+::: {.column width="15%"}
+![](soco-st/493108_man-with-smartphone.svg){fig-alt="Mann mit Smartphone" height="185"}
+:::
+
+::: {.column width="25%"}
+![](soco-st/493103_a-man-in-a-suit-with-a-pointing-stick.svg){fig-alt="Mann im Anzug mit Zeigestock" height="185"}
+:::
+
+::: {.column width="15%"}
+![](soco-st/492981_padlock-and-laptop.svg){fig-alt="Vorhängeschloss und Laptop" height="185"}
+:::
+
+::: {.column width="15%"}
+![](soco-st/492986_bad-guy.svg){fig-alt="Böse Person" height="185"}
+:::
+
+::::
+
+
+::: {.notes}
+Bei Datenschutz werden häufig Sachen durchmischt. Datenschutz ist sowohl ein Überbegriff wie auch das "Bauchgefühl" welches man subjektiv hat, das ist ein soziologische Seite. Datenschutzrecht ist eine juristische Frage, das DSG betrifft Privatpersonen und Unternehmen, das KDSG betrifft und beruflich, aber nicht die SuS. Wer plant in einem anderen Kanton zu arbeiten? Dort gibt es nochmals ein anderes. Datensicherheit ist für Informatiker, wie man sich technisch schützt.
+:::
+
+## 
+
+![](soco-st/493117_hand-wash.svg)
+
+##
+
+![Fedlex: Lebensmittelgesetz (LMG), Stand 1. Oktober 2024](resources_free/Fedlex_LMG_Ausschnitt.png)
+
+
+::: {.notes}
+Quelle: Fedlex, Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG), SR 817.0, vom 20. Juni 2014, Stand am 1. Oktober 2024. Vom Nutzer bereitgestellter Bildschirmausschnitt.
+https://www.fedlex.admin.ch/eli/cc/2017/62/de
+:::
+
+## {#washing-storing-groceries}
+
+![](resources_free/Washing_and_Storing_Groceries_2020.jpg)
+
+
+
+## 
+
+```{=html}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2397 701" style="display:block;width:100%;height:auto;margin:0 auto 24px" role="img" aria-labelledby="hygiene-titel">
+<title id="hygiene-titel">Hygiene: Verständnis, Gesetz mit Privat und Staat sowie Massnahmen</title>
+<g fill="#F0EFCD">
+<rect x="0" y="283" width="633" height="231" rx="39"/>
+<rect x="688" y="283" width="880" height="231" rx="39"/>
+<rect x="1623" y="283" width="770" height="231" rx="39"/>
+<rect x="688" y="543" width="394" height="133" rx="22"/>
+<rect x="1137" y="542" width="436" height="134" rx="22"/>
+</g>
+<rect x="0" y="2" width="2393" height="231" rx="39" fill="#CDCC99"/>
+<g fill="#000" font-family="Arial, sans-serif" font-size="92" text-anchor="middle">
+<text x="1196.5" y="152">Hygiene</text>
+<text x="316.5" y="432">Verständnis</text>
+<text x="1128" y="432">Gesetz</text>
+<text x="2008" y="432">Massnahmen</text>
+<text x="885" y="637" font-size="73">Privat</text>
+<text x="1355" y="636" font-size="73">Staat</text>
+</g>
+</svg>
+```
+
+:::: {.columns .hygiene-bilder}
+
+::: {.column width="33.333%"}
+![](soco-st/493117_hand-wash.svg){height="250"}
+:::
+
+::: {.column width="33.333%"}
+![](resources_free/Fedlex_LMG_Ausschnitt.png){width="100%"}
+:::
+
+::: {.column width="33.333%"}
+![](resources_free/Washing_and_Storing_Groceries_2020.jpg){height="250"}
+:::
+
+::::
+
+## {#triumph-des-todes data-state="bruegel-vollbild" data-background-image="resources_free/Bruegel_Triumph_des_Todes.jpg" data-background-size="cover" data-background-position="center" data-background-repeat="no-repeat" background-image-alt="Der Triumph des Todes von Pieter Bruegel dem Älteren"}
+
+
+## 
+
+```{=html}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2397 701" style="display:block;width:100%;height:auto;margin:0 auto 24px" role="img" aria-labelledby="datenschutz-titel">
+<title id="datenschutz-titel">Datenschutz: Datenschutz, Datenschutzrecht mit DSG und KDSG sowie Datensicherheit</title>
+<g fill="#F0EFCD">
+<rect x="0" y="283" width="633" height="231" rx="39"/>
+<rect x="688" y="283" width="880" height="231" rx="39"/>
+<rect x="1623" y="283" width="770" height="231" rx="39"/>
+<rect x="688" y="543" width="394" height="133" rx="22"/>
+<rect x="1137" y="542" width="436" height="134" rx="22"/>
+</g>
+<rect x="0" y="2" width="2393" height="231" rx="39" fill="#CDCC99"/>
+<g fill="#000" font-family="Arial, sans-serif" font-size="92" text-anchor="middle">
+<text x="1196.5" y="152">Datenschutz</text>
+<text x="316.5" y="432">Datenschutz</text>
+<text x="1128" y="432">Datenschutzrecht</text>
+<text x="2008" y="432">Datensicherheit</text>
+<text x="885" y="637" font-size="73">DSG</text>
+<text x="1355" y="636" font-size="73">KDSG</text>
+</g>
+</svg>
+```
+
+:::: {.columns}
+
+::: {.column width="30%"}
+![](soco-st/492710_various-races-cropped.svg){fig-alt="Verschiedene Personen" width="90%"}
+:::
+
+::: {.column width="15%"}
+![](soco-st/493108_man-with-smartphone.svg){fig-alt="Mann mit Smartphone" height="185"}
+:::
+
+::: {.column width="25%"}
+![](soco-st/493103_a-man-in-a-suit-with-a-pointing-stick.svg){fig-alt="Mann im Anzug mit Zeigestock" height="185"}
+:::
+
+::: {.column width="15%"}
+![](soco-st/492981_padlock-and-laptop.svg){fig-alt="Vorhängeschloss und Laptop" height="185"}
+:::
+
+::: {.column width="15%"}
+![](soco-st/492986_bad-guy.svg){fig-alt="Böse Person" height="185"}
+:::
+
+::::
+
+# Was ist Datenschutz?
+
+## {#srf-datenschutz}
+
+![](resources_free/SRF_Datenschutzeinstellungen.png){width="90%"}
+
+## {#face-fingerprint}
+
+![](resources_free/PHBern_Face_Fingerprint.png){height="700"}
+
+## {#fobizz-datenschutz}
+
+![Fobizz: Bestnoten im Datenschutz](resources_free/Fobizz_Datenschutz.jpg)
+
+## {#cyberangriff-pensionskassen}
+
+![](resources_free/BernerZeitung_Cyberangriff_Pensionskassen.png){width="100%"}
+
+## {#geruchsprobe}
+
+![](resources_free/Geruchsprobe_Glas.jpg){height="650"}
+
+## {#machtasymmetrie}
+
+![](resources_free/Machtasymmetrie.svg){width="100%"}
+
+## {#macht-grafik-24}
+
+![](resources_free/Macht_Grafik_24.svg){width="100%"}
+
+
+
+
+## {#macht-grafik-25}
+
+![](resources_free/Macht_Grafik_25.svg){width="100%"}
+
+
+
+
+## {#macht-grafik-26}
+
+![](resources_free/Macht_Grafik_26.svg){width="100%"}
+
+
+## {#dsg-kdsg .gesetzvergleich}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+![](resources_free/Flagge_Schweiz.svg){.gesetz-flagge height="140" fig-alt="Schweizer Flagge"}
+
+**Datenschutzgesetz (DSG)**
+
+**Artikel 1 Zweck**
+
+Dieses Gesetz bezweckt den **Schutz** der Persönlichkeit und der Grundrechte von **natürlichen Personen**, über die Personendaten bearbeitet werden.
+
+**Artikel 2 Persönlicher und sachlicher Geltungsbereich**
+
+::: {.gesetz-absatz}
+
+^1^ Dieses Gesetz gilt für die Bearbeitung von Personendaten natürlicher Personen durch:
+
+a. **private Personen**;
+b. **Bundesorgane**.
+
+:::
+
+::: {.gesetz-absatz}
+
+^2^ Es ist nicht anwendbar auf:
+
+a. Personendaten, die von einer natürlichen Person ausschliesslich zum persönlichen Gebrauch bearbeitet werden;
+
+:::
+
+:::
+
+::: {.column width="50%"}
+
+![](resources_free/Flagge_Bern.svg){.gesetz-flagge height="140" fig-alt="Flagge des Kantons Bern"}
+
+**Kantonales Datenschutzgesetz (KDSG)**  
+
+**Art. 1 Zweck**
+
+^1^ Dieses Gesetz bezweckt den Schutz des Grundrechts auf Datenschutz von Personen, über die Behörden Personendaten bearbeiten.
+
+**Artikel 3  Geltungsbereich**
+
+^1^ Dieses Gesetz gilt für
+
+a. die Bearbeitung von Personendaten natürlicher Personen durch Behörden,
+b. die Bearbeitung von Personendaten juristischer Personen durch Behörden, mit Ausnahme der Abschnitte 3 und 5. 
+
+:::
+
+::::
+
+## {#personendaten-definitionen .gesetzvergleich .definitionen}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+![](resources_free/Flagge_Schweiz.svg){.gesetz-flagge height="80" fig-alt="Schweizer Flagge"}
+
+**Bundesgesetz über den Datenschutz (DSG)**
+
+**Art. 5 Begriffe**
+
+**Personendaten**: alle Angaben, die sich auf eine bestimmte oder bestimmbare **natürliche Person** beziehen.
+
+**Besonders schützenswerte Personendaten** (Kurzfassung):
+
+- Religiöse, weltanschauliche, politische oder gewerkschaftliche Ansichten oder Tätigkeiten
+- Gesundheit, Intimsphäre, Zugehörigkeit zu einer Rasse oder Ethnie
+- Genetische Daten
+- Biometrische Daten zur eindeutigen Identifikation
+- Verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen
+- Massnahmen der sozialen Hilfe
+
+:::
+
+::: {.column width="50%"}
+
+![](resources_free/Flagge_Bern.svg){.gesetz-flagge height="80" fig-alt="Flagge des Kantons Bern"}
+
+**Kantonales Datenschutzgesetz (KDSG)**
+
+**Art. 2 Begriffe**
+
+**Personendaten**: Angaben über eine bestimmte oder bestimmbare **Person**.
+
+**Besonders schützenswerte Personendaten natürlicher Personen** (Kurzfassung):
+
+- Religiöse, weltanschauliche, politische oder gewerkschaftliche Ansichten oder Tätigkeiten
+- Ethnische Herkunft; Gesundheit und Intimsphäre
+- Genetische Daten; Biometrie zur eindeutigen Identifikation
+- Soziale Hilfe oder **Kindes- und Erwachsenenschutz**
+- Verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen
+
+**Bei juristischen Personen**: Verfolgungen oder Sanktionen sowie **Berufs-, Geschäfts- und Fabrikationsgeheimnisse**.
+
+:::
+
+::::
+
+::: {.notes}
+Quellen:
+
+- DSG, SR 235.1, Art. 5 Bst. a und c; geprüfte Fassung vom 7. Juli 2025: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250707/de/html/fedlex-data-admin-ch-eli-cc-2022-491-20250707-de-html-1.html
+- KDSG des Kantons Bern, BSG 152.04, Art. 2 Abs. 1 Bst. a, c und d; seit 1. September 2026 geltende Fassung: https://www.belex.sites.be.ch/app/de/texts_of_law/152.04
+
+Die Definitionen von Personendaten sind wörtlich wiedergegeben. Die Kategorien besonders schützenswerter Personendaten sind für die Folie gekürzt und zusammengefasst; die Aufzählungen decken alle gesetzlichen Kategorien ab. Im KDSG umfasst der Begriff Personendaten auch juristische Personen.
+:::
+
+##  {#kdsg-rechtsgrundlage .kdsg-rechtsgrundlage}
+
+![](resources_free/Flagge_Bern.svg){.absolute top="0" right="0" height="100" fig-alt="Flagge des Kantons Bern"}
+
+**Art. 4 Rechtsgrundlage**
+
+^1^ Die Behörde darf Personendaten bearbeiten, soweit dies
+
+a. gesetzlich vorgesehen ist oder
+b. der Erfüllung einer gesetzlichen Aufgabe dient.
+
+^2^ Sie darf besonders schützenswerte Personendaten bearbeiten oder ein Profiling mit hohem Risiko betreiben, wenn zusätzlich
+
+a. eine Grundlage im Gesetz dazu ermächtigt,
+b. es für die Erfüllung einer im Gesetz festgelegten Aufgabe unentbehrlich ist oder
+c. die betroffene Person ausdrücklich in eine oder mehrere bestimmte Bearbeitungen eingewilligt oder ihre Personendaten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich untersagt hat.
+
+::: {.notes}
+Quelle: Kantonales Datenschutzgesetz (KDSG), BSG 152.04, Art. 4 Abs. 1 und 2. Vom Nutzer bereitgestellter Gesetzeswortlaut.
+https://www.belex.sites.be.ch/app/de/texts_of_law/152.04
+
+Berner Flagge: Wikimedia Commons, «Flag of Canton of Bern.svg».
+:::
+
+##  {#kdsg-ausland .kdsg-rechtsgrundlage .kdsg-ausland-aufbewahrung}
+
+![](resources_free/Flagge_Bern.svg){.absolute top="0" right="0" height="100" fig-alt="Flagge des Kantons Bern"}
+
+**Art. 15 Bekanntgabe ins Ausland**
+
+^1^ Die Behörde darf Personendaten ins Ausland bekanntgeben, wenn ein angemessener Datenschutz gewährleistet werden kann durch
+
+a. einen völkerrechtlichen Vertrag,
+b. einen Feststellungsbeschluss des Bundesrates nach der Datenschutzgesetzgebung des Bundes oder
+c. andere hinreichende Garantien.
+
+**Art. 16 Vernichtung, Aufbewahrung und Archivierung**
+
+^1^ Die Behörde vernichtet nicht mehr benötigte Personendaten.
+
+^2^ Sie legt für jede Datensammlung fest, ob und wie lange die Personendaten aufzubewahren sind. Vorbehalten bleiben besondere Aufbewahrungsbestimmungen.
+
+::: {.notes}
+Quelle: Kantonales Datenschutzgesetz (KDSG), BSG 152.04, Art. 15 Abs. 1 und Art. 16 Abs. 1 und 2. Vom Nutzer bereitgestellter Gesetzeswortlaut.
+https://www.belex.sites.be.ch/app/de/texts_of_law/152.04
+
+Berner Flagge: Wikimedia Commons, «Flag of Canton of Bern.svg».
+:::
+
+## {#weltkarte-datenschutz}
+
+```{=html}
+<iframe src="resources_free/Weltkarte_Datenschutz.html" title="Interaktive Weltkarte zum Datenschutz" style="width: 100%; height: 790px; border: 0;"></iframe>
+```
+
+::: {.notes}
+Quelle der Einfärbung: Bundesamt für Justiz, «Schweizerische Anerkennung von Staaten, die einen angemessenen Datenschutz gewährleisten»; Tabellenstand auf der Quellseite: 15. September 2024. Abgerufen am 1. Dezember 2026.
+https://www.bj.admin.ch/de/schweizerische-anerkennung-von-staaten-die-einen-angemessenen-datenschutz-gewaehrleisten
+
+USA: Angemessenheit nur für Organisationen mit Swiss–U.S.-Data-Privacy-Framework-Zertifizierung. Kanada: im Geltungsbereich der in der Tabelle genannten privaten Datenschutzgesetzgebung. Die Sternchen der Staatenliste enthalten zusätzliche Einschränkungen für die Zusammenarbeit nach der Richtlinie (EU) 2016/680. Grün bedeutet keine pauschale Freigabe einzelner Dienste; grau bedeutet keine Anerkennung auf dieser Staatenliste, nicht ein generelles Übermittlungsverbot.
+
+Kartengrundlage: Natural Earth, Admin 0 Countries, 1:50 Mio. (Public Domain); Projektionen und Zeichnung mit D3 Geo. Die Einfärbung folgt den Staaten/Gebieten der Liste, nicht pauschal allen abhängigen Überseegebieten.
+https://www.naturalearthdata.com/
+:::
+
+# Datensicherheit
+
+## {#kdsg-datensicherheit .kdsg-rechtsgrundlage .sicherheitsartikel}
+
+![](resources_free/Flagge_Bern.svg){.absolute top="0" right="0" height="100" fig-alt="Flagge des Kantons Bern"}
+
+::: {.gesetztext}
+
+
+**Art. 10 Datensicherheit**
+
+^1^ Wer Personendaten bearbeitet, sorgt mit geeigneten technischen und organisatorischen Massnahmen für eine dem Risiko für die betroffenen Personen angemessene Datensicherheit.
+
+**Art. 43 Aufgaben**
+
+^1^ Die Datenschutzbehörden
+
+a. überwachen die Anwendung der Datenschutzbestimmungen einschliesslich der Datensicherheit,
+
+
+
+**Art. 26 Meldung von Verletzungen der Datensicherheit an die Datenschutzbehörden**
+
+^2^ Eine Verletzung der Datensicherheit im Sinne dieser Bestimmung liegt vor, wenn Personendaten
+
+a. verloren gehen,
+b. unbeabsichtigt oder unberechtigt gelöscht, vernichtet oder verändert werden,
+c. Unbefugten offengelegt oder zugänglich gemacht werden.
+
+:::
+
+::: {.notes}
+Quelle: Kantonales Datenschutzgesetz (KDSG), BSG 152.04, Art. 26 Abs. 1 und 2. Vom Nutzer bereitgestellter Gesetzeswortlaut.
+https://www.belex.sites.be.ch/app/de/texts_of_law/152.04
+:::
+
+## {#schutzziele-datensicherheit .schutzziele}
+
+:::: {.columns}
+
+::: {.column width="33.333%"}
+
+**VERTRAULICHKEIT**
+
+![](resources_free/Datensicherheit_Vertraulichkeit.png){width="100%" fig-alt="Schlüssel, Wissen und Authentifizierung sowie FIDO-Alliance-Logo"}
+
+:::
+
+::: {.column .integritaet-spalte width="33.333%"}
+
+**INTEGRITÄT**
+
+::: {.integritaet-icons}
+
+![](resources_free/fa-file-signature.svg){height="100" fig-alt="Digitale Signatur"} ![](resources_free/fa-clock-rotate-left.svg){height="100" fig-alt="Versionierung und Änderungshistorie"}
+
+:::
+
+:::
+
+::: {.column width="33.333%"}
+
+**VERFÜGBARKEIT**
+
+![](resources_free/Datensicherheit_Verfuegbarkeit.png){width="100%" fig-alt="3-2-1-Backupregel und Wolke als Symbol für Verfügbarkeit"}
+
+:::
+
+::::
+
+::: {.notes}
+Grafiken übernommen aus Richard Conrardy, Individualisierte Lerngelegenheit, 2. Dezember 2025, Folie 38. Für weissen Hintergrund in Schwarz übertragen.
+
+Integrität: digitale Signaturen sowie Versionierung und Änderungshistorie. Symbole «file-signature» und «clock-rotate-left»: Font Awesome Free, Classic Solid, CC BY 4.0.
+https://fontawesome.com/license/free
+:::
+
+## {#or-arbeitnehmerhaftung .kdsg-rechtsgrundlage .sicherheitsartikel}
+
+![](resources_free/Flagge_Schweiz.svg){.absolute top="0" right="0" height="100" fig-alt="Schweizer Flagge"}
+
+::: {.gesetztext}
+
+**Obligationenrecht (OR)**
+
+**Art. 321e**
+
+^1^ Der Arbeitnehmer ist für den Schaden verantwortlich, den er absichtlich oder fahrlässig dem Arbeitgeber zufügt.
+
+:::
+
+::: {.notes}
+Quelle: Obligationenrecht (OR), SR 220, Art. 321e Abs. 1. Vom Nutzer bereitgestellter Gesetzeswortlaut.
+https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_321_e
+
+Die Bestimmung ist hier als Auszug aus dem OR wiedergegeben. Die Haftung im konkreten Arbeitsverhältnis, insbesondere bei öffentlich-rechtlicher Anstellung, ist gesondert zu beurteilen.
+:::
+
+## {#phbern-forum}
+
+::: {.center-quote}
+https://forum.phbern.ch/
+:::
+
+![](soco-st/493354_female-worker.svg){.absolute left="-300" fig-alt="Mitarbeiterin"}
+
+::: {.notes}
+Dort arbeiten auch Juristen der PH und geben richtig korrekte Antworten, die meistens lauten «es hängt davon ab».
+:::

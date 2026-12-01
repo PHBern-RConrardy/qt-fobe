@@ -1,0 +1,180 @@
+/* Vollbildfolien: Bild über der Gestaltung der Extension anzeigen. */
+html.bruegel-vollbild .reveal:not(.overview) > .backgrounds {
+  z-index: 100;
+  pointer-events: none;
+}
+html.bruegel-vollbild .reveal :is(.slide-logo, .slide-number, .footer),
+.reveal .slides #triumph-des-todes::before,
+.reveal .slides #triumph-des-todes::after {
+  display: none !important;
+}
+
+/* Drei gleich breite Spalten; jedes Bild ist darin horizontal zentriert. */
+.reveal .columns.hygiene-bilder {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+.reveal .hygiene-bilder > .column {
+  width: 100% !important;
+  min-width: 0;
+  text-align: center;
+}
+.reveal .hygiene-bilder :is(p, figure, .quarto-figure) {
+  width: 100%;
+  margin: 0;
+}
+.reveal .hygiene-bilder img {
+  display: block;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Gesetzesvergleich: zwei gleich breite Spalten mit Flaggen über dem Text. */
+.reveal .gesetzvergleich .columns {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 70px;
+}
+.reveal .gesetzvergleich .column {
+  width: 100% !important;
+  font-size: 30px;
+  line-height: 1.25;
+}
+.reveal .gesetzvergleich .gesetz-flagge {
+  display: block;
+  margin: 0 auto 12px;
+}
+.reveal .gesetzvergleich p {
+  margin: 0 0 18px;
+}
+.reveal .gesetzvergleich ol {
+  margin-top: 0;
+}
+
+/* Gesetzestext: hochgestellte Absatznummern und eingerückte Buchstabenlisten. */
+.reveal .gesetzvergleich .gesetz-absatz {
+  margin-bottom: 18px;
+}
+.reveal .gesetzvergleich ol {
+  display: block;
+  list-style-type: lower-alpha;
+  margin: 0 0 18px 1.6em;
+  padding-left: 0.4em;
+}
+.reveal .gesetzvergleich li {
+  padding-left: 0.25em;
+  margin-bottom: 0.15em;
+}
+.reveal .gesetzvergleich li p {
+  margin-bottom: 0;
+}
+
+.reveal .gesetzvergleich ol > li::marker {
+  content: counter(list-item, lower-alpha) ". ";
+}
+
+/* Die Definitionsfolie enthält die Kategorien beider Gesetze in Kurzfassung. */
+.reveal .definitionen h2 {
+  font-size: 36px;
+}
+.reveal .definitionen .column {
+  font-size: 25px;
+  line-height: 1.2;
+}
+.reveal .definitionen p {
+  margin-bottom: 12px;
+}
+.reveal .definitionen ul {
+  margin: 0 0 12px 1em;
+}
+.reveal .definitionen li {
+  margin-bottom: 0.25em;
+}
+
+/* KDSG Art. 4: Gesetzestext mit Absatznummern und Buchstabenlisten. */
+.reveal .kdsg-rechtsgrundlage {
+  font-size: 32px;
+  line-height: 1.3;
+}
+.reveal .kdsg-rechtsgrundlage h2 {
+  padding-right: 130px;
+  margin-bottom: 65px;
+}
+.reveal .kdsg-rechtsgrundlage ol {
+  display: block;
+  margin: 0 0 28px 1.6em;
+  padding-left: 0.4em;
+}
+.reveal .kdsg-rechtsgrundlage li {
+  padding-left: 0.25em;
+  margin-bottom: 0.3em;
+}
+.reveal .kdsg-rechtsgrundlage ol > li::marker {
+  content: counter(list-item, lower-alpha) ". ";
+}
+
+/* Zwei Gesetzesartikel auf derselben Folie. */
+.reveal .kdsg-ausland-aufbewahrung {
+  font-size: 30px;
+  line-height: 1.25;
+}
+.reveal .kdsg-ausland-aufbewahrung h2 {
+  margin-bottom: 45px;
+}
+.reveal .kdsg-ausland-aufbewahrung p {
+  margin: 0 0 18px;
+}
+.reveal .kdsg-ausland-aufbewahrung ol {
+  margin-bottom: 25px;
+}
+
+/* Gesetzesauszüge im Abschnitt Datensicherheit. */
+.reveal .sicherheitsartikel .gesetztext {
+  padding-top: 115px;
+}
+.reveal .sicherheitsartikel p {
+  margin: 0 0 24px;
+}
+
+/* Drei Schutzziele mit den Grafiken aus der ursprünglichen Präsentation. */
+.reveal .schutzziele .columns {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+.reveal .schutzziele .column {
+  width: 100% !important;
+  text-align: center;
+  font-size: 30px;
+}
+.reveal .schutzziele .column > p {
+  margin: 0;
+}
+.reveal .schutzziele img {
+  display: block;
+  margin: 0 auto;
+}
+
+.reveal .schutzziele .integritaet-spalte {
+  position: relative;
+}
+.reveal .schutzziele .integritaet-icons {
+  position: absolute;
+  top: 150px;
+  left: 0;
+  width: 100%;
+}
+.reveal .schutzziele .integritaet-icons > p {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 120px;
+  margin: 0;
+}
+.reveal .schutzziele .integritaet-icons img {
+  margin: 0;
+}
+

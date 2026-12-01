@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2397 701" role="img" aria-labelledby="datenschutz-titel">
+<title id="datenschutz-titel">Datenschutz: Datenschutz, Datenschutzrecht mit DSG und KDSG sowie Datensicherheit</title>
+<g fill="#F0EFCD">
+<rect x="0" y="283" width="633" height="231" rx="39"/>
+<rect x="688" y="283" width="880" height="231" rx="39"/>
+<rect x="1623" y="283" width="770" height="231" rx="39"/>
+<rect x="688" y="543" width="394" height="133" rx="22"/>
+<rect x="1137" y="542" width="436" height="134" rx="22"/>
+</g>
+<rect x="0" y="2" width="2393" height="231" rx="39" fill="#CDCC99"/>
+<g fill="#000" font-family="Arial, sans-serif" font-size="92" text-anchor="middle">
+<text x="1196.5" y="152">Datenschutz</text>
+<text x="316.5" y="432">Datenschutz</text>
+<text x="1128" y="432">Datenschutzrecht</text>
+<text x="2008" y="432">Datensicherheit</text>
+<text x="885" y="637" font-size="73">DSG</text>
+<text x="1355" y="636" font-size="73">KDSG</text>
+</g>
+</svg>
