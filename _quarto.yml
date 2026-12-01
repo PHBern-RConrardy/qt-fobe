@@ -1,14 +1,16 @@
 project:
   type: website
+  output-dir: docs
   post-render:
     - _extensions/PHBern-RConrardy/phbern/export-pdf.ts
   resources:
+    - .nojekyll
     - resources_free/**
     - resources_non_free/**
 
 website:
   title: "QT-Forschung"
-  site-url: "https://qt-forschung.pages.dev"
+  site-url: "https://phbern-rconrardy.github.io/qt-fobe/"
   navbar:
     left:
       - href: index.qmd
